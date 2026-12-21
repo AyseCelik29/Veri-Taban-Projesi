@@ -46,6 +46,7 @@ Bir otelin oda, oda tipi, sezon fiyatı, misafir, rezervasyon, konaklama, ödeme
 │   └── js/{api.js,charts.js,app.js}
 ├── docs/
 │   ├── PROJE_RAPORU.md            # ER diyagramı (Mermaid), 3NF, test senaryoları
+│   ├── DEMO_VIDEO_SENARYOSU.md    # YouTube tanıtım videosu akışı
 │   └── Otel_Rezervasyon_API.postman_collection.json
 └── setup_db.bat                   # Tek tık PostgreSQL kurulum betiği (Windows)
 ```
