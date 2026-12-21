@@ -11,7 +11,8 @@ public interface KullaniciRepository extends JpaRepository<Kullanici, Integer> {
     @Query("SELECT k FROM Kullanici k WHERE LOWER(k.ePosta) = LOWER(:eposta)")
     Optional<Kullanici> findByEPostaIgnoreCase(@Param("eposta") String eposta);
 
-    boolean existsByEPostaIgnoreCase(String eposta);
+    @Query("SELECT COUNT(k) > 0 FROM Kullanici k WHERE LOWER(k.ePosta) = LOWER(:eposta)")
+    boolean existsByEPostaIgnoreCase(@Param("eposta") String eposta);
 
     List<Kullanici> findBySifreHash(String sifreHash);
 }

@@ -2,6 +2,7 @@
 backend/target/
 *.class
 *.jar
+!backend/.mvn/wrapper/maven-wrapper.jar
 *.war
 *.log
 
